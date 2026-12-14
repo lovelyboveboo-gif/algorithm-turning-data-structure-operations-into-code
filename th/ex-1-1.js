@@ -8,6 +8,16 @@
 */
 
 // Start coding here
+function calculateTempt(tempt) {
+  const result = [];
+
+  for (let i = 0; i < tempt.length; i++) {
+    const celsius = ((tempt[i] - 32) * 5) / 9;
+    result.push(celsius);
+  }
+
+  return result;
+}
 
 const tempt1 = [14.0, 15.8, 24.8, 32.0];
 console.log(calculateTempt(tempt1)); // [ -10, -9, -4, 0 ]

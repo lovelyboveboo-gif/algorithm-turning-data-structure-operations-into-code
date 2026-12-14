@@ -10,6 +10,22 @@
 */
 
 // Start coding here
+function sumOddNumber(numbers) {
+  let sum = 0;
+
+  for (let i = 0; i < numbers.length; i++) {
+    const number = numbers[i];
+    const isOdd = number % 2 !== 0;
+    const isDivisibleBy3Or5 = number % 3 === 0 || number % 5 === 0;
+    const isDivisibleBy11 = number % 11 === 0;
+
+    if (isOdd && isDivisibleBy3Or5 && !isDivisibleBy11) {
+      sum += number;
+    }
+  }
+
+  return sum;
+}
 
 const numbers1 = [1, 2, 3, 5, 6, 8, 11, 13];
 console.log(sumOddNumber(numbers1)); // 8 จาก [3, 5]

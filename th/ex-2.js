@@ -7,6 +7,15 @@
 */
 
 // Start coding here
+function reverseText(text) {
+  let result = "";
+
+  for (let i = text.length - 1; i >= 0; i--) {
+    result += text[i].toLowerCase();
+  }
+
+  return result;
+}
 
 let text1 = "Techup";
 console.log(reverseText(text1)); // puhcet
